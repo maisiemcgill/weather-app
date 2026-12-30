@@ -1,25 +1,24 @@
+
 # Weather Application
 
-A web application built with HTML, CSS and JavaScript that retrieves weather data from an external API to display current weather conditions and forecasts.
-
-## Overview
-
-This project demonstrates my ability to work with external APIs, retrieve and display dynamic data, and build an interactive web application.
+A weather application built using HTML, CSS and JavaScript that retrieves weather information from an external API and displays current conditions and a five-day forecast.
 
 ## Features
 
-- Retrieve weather data from an external API.
-- Display current weather conditions.
-- Show weather forecasts.
-- Present weather information through a user interface.
-- Allow users to interact with the application to view weather information.
+- Search for weather by city.
+- Display current temperature and weather conditions.
+- Show humidity, wind speed and feels-like temperature.
+- Display a five-day weather forecast.
+- Change the background depending on day or night.
+- Save the last searched location using local storage.
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- External Weather API
+- OpenWeatherMap API
+- Browser Local Storage
 
 ## Live Demo
 
@@ -31,10 +30,4 @@ This project demonstrates my ability to work with external APIs, retrieve and di
 
 ## What I Learned
 
-Through this project, I developed my understanding of JavaScript, API integration and displaying data retrieved from an external source. It also helped me practise building interactive interfaces and connecting a front-end application to an external service.
-
-## Future Improvements
-
-- Improve error handling for unsuccessful API requests.
-- Add clearer feedback when a location cannot be found.
-- Further improve the responsive design and user experience.
+This project helped me develop my understanding of JavaScript, API integration and working with external data. I gained experience retrieving weather information, handling user input, updating webpage content and using local storage.
